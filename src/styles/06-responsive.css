@@ -1,0 +1,13 @@
+/* Mobile / small screens */
+@media (max-width: 760px){
+  #glow, .hire{ display: none; }
+  .wm{ font-size: 26px; }
+  nav .links{ overflow-x: auto; flex: 1; min-width: 0; margin: 0 8px; scrollbar-width: none; }
+  nav .links::-webkit-scrollbar{ display: none; }
+  nav a.l{ padding: 6px 12px; font-size: 15px; white-space: nowrap; }
+  .hero{ grid-template-columns: 1fr; min-height: 0; padding: 32px 0 48px; }
+  .photo{ order: -1; width: 260px; font-size: 72px; justify-self: start; }
+  h1{ font-size: 46px; }
+  .row, .grid{ grid-template-columns: 1fr; }
+  .mail{ font-size: 22px; }
+}

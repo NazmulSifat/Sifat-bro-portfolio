@@ -1,0 +1,21 @@
+/* Design tokens: change colors here and the whole site updates */
+:root {
+  --bg: #f6f6f8;
+  --surf: #fff;
+  --ink: #2f3d63;       /* headings / primary */
+  --text: #62626c;      /* body text */
+  --accent: #e8833a;    /* orange accent */
+  --line: #e4e4ea;
+  --glass: rgba(246, 246, 248, .85);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17161c; --surf: #211f28; --ink: #b4c2ee; --text: #a8a6b2;
+    --line: #35323e; --glass: rgba(23, 22, 28, .85); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #17161c; --surf: #211f28; --ink: #b4c2ee; --text: #a8a6b2;
+  --line: #35323e; --glass: rgba(23, 22, 28, .85); color-scheme: dark;
+}
