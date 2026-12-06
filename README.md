@@ -1,3 +1,4 @@
+
 # Nazmul Islam Sifat – Portfolio (React + Vite)
 
 ## Run
@@ -26,3 +27,6 @@ public/                     # static files (put photo.jpg here)
 - Photo: put `photo.jpg` in `public/`, then in `profile.js` set `photo: `${import.meta.env.BASE_URL}photo.jpg``
 - Colors: `src/styles/01-variables.css`
 - New page: add id + label in `profile.js`, create `src/pages/<Name>.jsx`, register it in `PAGES` in `App.jsx`
+
+# Sifat-bro-portfolio
+>>>>>>> f4ab65fffabc8c682bcfe3016305e119f1666f8a
